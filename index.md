@@ -11,3 +11,5 @@ Spotové ceny elektřiny pro Česko a Slovensko na iPhonu: dnešní a zítřejš
 - [Podpora](support)
 - [Zásady ochrany osobních údajů](privacy)
 - [Podmínky použití](terms)
+
+[Slovenská verzia](sk/) · [English](en/)

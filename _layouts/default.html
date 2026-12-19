@@ -19,9 +19,11 @@
 <body>
 <main>
 {% if page.lang == 'en' %}
-<nav><a class="brand" href="{{ '/en/' | relative_url }}">Spotovka</a><a href="{{ '/en/support' | relative_url }}">Support</a><a href="{{ '/en/privacy' | relative_url }}">Privacy</a><a href="{{ '/en/terms' | relative_url }}">Terms</a><a href="{{ '/' | relative_url }}">Česky</a></nav>
+<nav><a class="brand" href="{{ '/en/' | relative_url }}">Spotovka</a><a href="{{ '/en/support' | relative_url }}">Support</a><a href="{{ '/en/privacy' | relative_url }}">Privacy</a><a href="{{ '/en/terms' | relative_url }}">Terms</a><a href="{{ '/' | relative_url }}">Česky</a><a href="{{ '/sk/' | relative_url }}">Slovensky</a></nav>
+{% elsif page.lang == 'sk' %}
+<nav><a class="brand" href="{{ '/sk/' | relative_url }}">Spotovka</a><a href="{{ '/sk/support' | relative_url }}">Podpora</a><a href="{{ '/sk/privacy' | relative_url }}">Súkromie</a><a href="{{ '/sk/terms' | relative_url }}">Podmienky</a><a href="{{ '/' | relative_url }}">Česky</a><a href="{{ '/en/' | relative_url }}">English</a></nav>
 {% else %}
-<nav><a class="brand" href="{{ '/' | relative_url }}">Spotovka</a><a href="{{ '/support' | relative_url }}">Podpora</a><a href="{{ '/privacy' | relative_url }}">Soukromí</a><a href="{{ '/terms' | relative_url }}">Podmínky</a><a href="{{ '/en/' | relative_url }}">English</a></nav>
+<nav><a class="brand" href="{{ '/' | relative_url }}">Spotovka</a><a href="{{ '/support' | relative_url }}">Podpora</a><a href="{{ '/privacy' | relative_url }}">Soukromí</a><a href="{{ '/terms' | relative_url }}">Podmínky</a><a href="{{ '/sk/' | relative_url }}">Slovensky</a><a href="{{ '/en/' | relative_url }}">English</a></nav>
 {% endif %}
 {{ content }}
 <footer>© 2026 Václav Urban</footer>
