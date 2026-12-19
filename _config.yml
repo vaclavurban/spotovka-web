@@ -1,4 +1,4 @@
 title: Spotovka
 description: Spotové ceny elektřiny pro Česko a Slovensko
 markdown: kramdown
-exclude: [README.md, sync-legal.sh]
+exclude: [README.md]
