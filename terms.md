@@ -18,7 +18,7 @@ Aplikaci stahuješ z App Storu. Pro její používání platí také Standardní
 
 Aplikace ukazuje spotové ceny elektřiny z denního trhu (den předem) pro Česko a Slovensko a z nich spočítanou orientační konečnou cenu podle údajů, které zadáš (přirážka dodavatele, distribuce, poplatky, DPH, časy nízkého tarifu).
 
-**Ceny jsou orientační.** Skutečná cena závisí na tvé smlouvě s dodavatelem a na ceníku distributora. Provozovatel neručí za to, že jsou data úplná, přesná a dostupná včas. Data pocházejí od třetích stran (Energy-Charts / Fraunhofer ISE, Bundesnetzagentur | SMARD.de, ČNB, ČEZ Distribuce, EG.D) a mohou být zpožděná, chybná nebo nedostupná.
+**Ceny jsou orientační.** Skutečná cena závisí na tvé smlouvě s dodavatelem a na ceníku distributora. Provozovatel neručí za to, že jsou data úplná, přesná a dostupná včas. Data pocházejí od třetích stran (ENTSO-E Transparency Platform, ČNB, ČEZ Distribuce, EG.D) a mohou být zpožděná, chybná nebo nedostupná.
 
 Aplikace není finanční ani energetické poradenství. Rozhodnutí, kdy elektřinu spotřebovat, děláš sám(a). Totéž platí pro automatizace, které si nastavíš (například spínání zásuvky přes Zkratky).
 

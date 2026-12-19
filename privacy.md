@@ -47,7 +47,6 @@ Hlášení neobsahuje tvoje nastavení, zadaný kód HDO, region ani PSČ, sním
 Aplikace stahuje veřejná data. Kdo požadavek přijme, vidí tvoji IP adresu a technické údaje požadavku, jako u každé webové stránky:
 
 - **Náš server pro ceny elektřiny, provozovaný u Cloudflare, Inc. (USA)**: ceny elektřiny. Posílá se jen země a dny, o které jde, nic dalšího. Cloudflare uchovává technické záznamy o požadavcích (mimo jiné IP adresu a čas) nejvýš několik dní a my do nich nahlížíme jen při řešení provozních problémů. Cloudflare je náš zpracovatel; údaje může zpracovávat i mimo EU, na základě standardních smluvních doložek EU (cloudflare.com/privacypolicy).
-- **Energy-Charts (Fraunhofer ISE, Německo)**: ceny elektřiny, když náš server není dostupný, a historie cen,
 - **Česká národní banka**: kurz eura,
 - **ČEZ Distribuce** nebo **EG.D (distribuce24.cz)**: časy nízkého tarifu. Odesílá se jen kód HDO, region nebo PSČ, které zadáš, a jen když stahování zapneš.
 

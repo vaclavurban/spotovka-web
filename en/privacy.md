@@ -47,7 +47,6 @@ A report does not contain your settings, the HDO code, region or postcode you en
 The app downloads public data. Whoever receives a request sees your IP address and the technical details of the request, like any website:
 
 - **Our electricity price server, run on Cloudflare, Inc. (USA)**: electricity prices. Only the country and the days in question are sent, nothing else. Cloudflare keeps technical request logs (including the IP address and time) for a few days at most, and we look at them only to fix operational problems. Cloudflare is our processor; it may process data outside the EU under the EU Standard Contractual Clauses (cloudflare.com/privacypolicy).
-- **Energy-Charts (Fraunhofer ISE, Germany)**: electricity prices when our server is unavailable, and the price history,
 - **Czech National Bank**: the euro exchange rate,
 - **ČEZ Distribuce** or **EG.D (distribuce24.cz)**: low-tariff times. Only the HDO code, region or postcode you enter is sent, and only when you turn downloading on.
 

@@ -18,7 +18,7 @@ You download the app from the App Store. Apple's Standard End User License Agree
 
 The app shows day-ahead spot electricity prices for Czechia and Slovakia, and an indicative final price calculated from the details you enter (supplier markup, distribution, fees, VAT, low-tariff times).
 
-**Prices are indicative.** Your actual price depends on your contract with your supplier and on your distributor's price list. The operator does not guarantee that the data is complete, accurate or available on time. The data comes from third parties (Energy-Charts / Fraunhofer ISE, Bundesnetzagentur | SMARD.de, the Czech National Bank, ČEZ Distribuce, EG.D) and may be delayed, wrong or unavailable.
+**Prices are indicative.** Your actual price depends on your contract with your supplier and on your distributor's price list. The operator does not guarantee that the data is complete, accurate or available on time. The data comes from third parties (ENTSO-E Transparency Platform, the Czech National Bank, ČEZ Distribuce, EG.D) and may be delayed, wrong or unavailable.
 
 The app is not financial or energy advice. You decide when to use electricity, including through automations you set up yourself (for example switching a smart plug with Shortcuts).
 
